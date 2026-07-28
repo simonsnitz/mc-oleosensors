@@ -1,2 +1,2 @@
-# dOelsnitz-lab
-Data and code associated with publications from Simon d'Oelsnitz's group.
+# mc-oleosensors
+Data and code associated with the paper "Engineering a generalist biosensor for medium-chain oleochemicals" from the d'Oelsnitz group.
